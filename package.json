@@ -1,0 +1,17 @@
+{
+  "name": "gereja-kabeth-suli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0",
+    "tus-js-client": "4.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
